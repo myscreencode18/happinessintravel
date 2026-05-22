@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+@import "tailwindcss";
+
+:root {
+  --gold: #FFCB18;
+  --navy: #01174D;
+  --navy-deep: #010E33;
+  --gray: #AEB6C2;
+  --bg: #07101F;
+  --bg2: #050D18;
+  --border: rgba(255,255,255,0.07);
+  --card: rgba(1,23,77,0.2);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #07101F;
+  color: #F5F7FA;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+a { text-decoration: none; color: inherit; }
+::-webkit-scrollbar { width: 3px; }
+::-webkit-scrollbar-track { background: #010E33; }
+::-webkit-scrollbar-thumb { background: #FFCB18; }
+
+.font-serif { font-family: 'Playfair Display', serif !important; }
+
+@keyframes dash {
+  0%   { stroke-dashoffset: 800; opacity: 0; }
+  8%   { opacity: 0.5; }
+  92%  { opacity: 0.5; }
+  100% { stroke-dashoffset: 0; opacity: 0; }
+}
+@keyframes glow-dot {
+  0%, 100% { opacity: 1; }
+  50%       { opacity: 0.2; }
+}
+@keyframes floatY {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-7px); }
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.anim-dash  { animation: dash 6s ease-in-out infinite; }
+.anim-dot   { animation: glow-dot 2.5s ease-in-out infinite; }
+.anim-float { animation: floatY 2s ease-in-out infinite; }
+.anim-spin  { animation: spin 1s linear infinite; }
